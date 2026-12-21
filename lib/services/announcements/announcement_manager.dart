@@ -27,6 +27,10 @@ class AnnouncementManager {
 
   AppSettings settings;
 
+  /// The language the phone can actually speak (a missing TTS voice falls back
+  /// to English); alerts must be written in it or the voice reads gibberish.
+  VoiceLanguage? voice;
+
   static const requiredHits = 2;
   static const criticalRepeat = Duration(seconds: 3);
 
@@ -64,7 +68,7 @@ class AnnouncementManager {
     _lastSaid[_key(best)] = now;
     _lastAnnouncementAt = now;
     return last = Announcement(
-      text: Phrases(settings.language).alert(best),
+      text: Phrases(voice ?? settings.language).alert(best),
       level: best.level,
       detection: best,
       at: now,

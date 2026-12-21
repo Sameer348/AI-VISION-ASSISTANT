@@ -174,6 +174,11 @@ void main() {
       c.listen(detectionProvider, (_, _) {});
       await ctrl().start();
       expect(f.voice.spoken.last, 'Detection started.');
+      // Alerts too: an English voice reading Urdu script is silent or garbled.
+      await frame([chair]);
+      await frame([chair]);
+      expect(f.voice.spoken.last, 'Chair on your left.');
+      expect(st().lastAnnouncement?.text, 'Chair on your left.'); // the on-screen "Last alert"
     });
   });
 

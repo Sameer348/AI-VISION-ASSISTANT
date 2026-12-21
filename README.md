@@ -7,6 +7,27 @@ the app speaks what it sees and which side it is on: left, ahead or right.
 It is an aid, **not** a replacement for a white cane, a guide dog or
 orientation and mobility training.
 
+<p>
+  <img src="store/ios/screenshots/iphone_6.9/01.png" width="150" alt="Home: Start Detection">
+  <img src="store/ios/screenshots/iphone_6.9/02.png" width="150" alt="Voice assistant">
+  <img src="store/ios/screenshots/iphone_6.9/03.png" width="150" alt="Language settings">
+  <img src="store/ios/screenshots/iphone_6.9/04.png" width="150" alt="Urdu home screen">
+  <img src="store/ios/screenshots/iphone_6.9/05.png" width="150" alt="Obstacles first">
+  <img src="store/ios/screenshots/iphone_6.9/06.png" width="150" alt="Help and safety">
+</p>
+
+## Download
+
+| | |
+|---|---|
+| Android APK (install on a phone) | [Releases → AIVisionAssistant-1.0.0.apk](https://github.com/Sameer348/AI-VISION-ASSISTANT/releases/latest) |
+| Android App Bundle (Google Play) | [Releases → AIVisionAssistant-1.0.0.aab](https://github.com/Sameer348/AI-VISION-ASSISTANT/releases/latest) |
+| Package / bundle id | `com.aivision.blindassist.objectdetector` |
+| Privacy policy | https://sameer348.github.io/AI-VISION-ASSISTANT/ |
+
+Tested in release mode on a Samsung Galaxy S10 (Android 12): onboarding,
+live camera preview and on-device detection.
+
 ## What it does
 
 - **Live detection**, fully offline. EfficientDet-Lite0 (80 COCO object types:

@@ -99,6 +99,7 @@ class DetectionController extends Notifier<DetectionState> {
   DetectionState build() {
     _manager = AnnouncementManager(settings: ref.read(settingsProvider));
     ref.listen(settingsProvider, (_, next) => _manager.settings = next);
+    ref.listen(voiceSupportProvider, (_, next) => _manager.voice = next.value?.effective, fireImmediately: true);
     // Privacy: the camera never keeps running in the background.
     final lifecycle = AppLifecycleListener(onPause: _onBackgrounded);
     final camera = _camera; // ref can't be used inside onDispose
